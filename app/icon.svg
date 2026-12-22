@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Neko Winter logo">
+  <!-- background circle -->
+  <circle cx="60" cy="60" r="58" fill="#fffdf9" stroke="#b85c48" stroke-width="4"/>
+  <!-- ears -->
+  <path d="M30 52 L34 20 L56 38 Z" fill="#fff" stroke="#3a2f2a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M90 52 L86 20 L64 38 Z" fill="#fff" stroke="#3a2f2a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M36 44 L38 28 L49 37 Z" fill="#f2b8a8"/>
+  <path d="M84 44 L82 28 L71 37 Z" fill="#f2b8a8"/>
+  <!-- head -->
+  <ellipse cx="60" cy="66" rx="34" ry="30" fill="#fff" stroke="#3a2f2a" stroke-width="3"/>
+  <!-- winter scarf -->
+  <path d="M30 84 Q60 102 90 84 L92 92 Q60 110 28 92 Z" fill="#b85c48"/>
+  <rect x="70" y="92" width="9" height="16" rx="3" fill="#9e4c3a"/>
+  <!-- eyes -->
+  <ellipse cx="47" cy="64" rx="4" ry="5" fill="#3a2f2a"/>
+  <ellipse cx="73" cy="64" rx="4" ry="5" fill="#3a2f2a"/>
+  <circle cx="48.5" cy="62" r="1.4" fill="#fff"/>
+  <circle cx="74.5" cy="62" r="1.4" fill="#fff"/>
+  <!-- blush -->
+  <ellipse cx="40" cy="74" rx="5" ry="3" fill="#f2b8a8" opacity="0.8"/>
+  <ellipse cx="80" cy="74" rx="5" ry="3" fill="#f2b8a8" opacity="0.8"/>
+  <!-- nose and mouth -->
+  <path d="M57 71 L63 71 L60 74 Z" fill="#d97a68"/>
+  <path d="M60 74 Q60 79 55 78 M60 74 Q60 79 65 78" fill="none" stroke="#3a2f2a" stroke-width="2" stroke-linecap="round"/>
+  <!-- whiskers -->
+  <path d="M24 68 L38 70 M24 76 L38 75 M96 68 L82 70 M96 76 L82 75" stroke="#3a2f2a" stroke-width="1.6" stroke-linecap="round"/>
+  <!-- snowflake -->
+  <g stroke="#8fb3d9" stroke-width="2" stroke-linecap="round" transform="translate(97 26)">
+    <path d="M0 -8 V8 M-7 -4 L7 4 M-7 4 L7 -4"/>
+  </g>
+</svg>

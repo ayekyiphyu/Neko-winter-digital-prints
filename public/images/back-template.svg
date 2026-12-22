@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" width="900" height="1200">
+  <!-- Postcard back side, 3:4 portrait to match the front designs (900x1200). -->
+  <rect width="900" height="1200" fill="#fffdf9"/>
+
+  <!-- Thin inner border -->
+  <rect x="30" y="30" width="840" height="1140" rx="18" fill="none" stroke="#e8dfd5" stroke-width="3"/>
+
+  <!-- Header -->
+  <text x="80" y="120" font-family="Georgia, 'Times New Roman', serif" font-size="44" letter-spacing="10" fill="#b85c48">POST CARD</text>
+  <text x="82" y="158" font-family="Helvetica, Arial, sans-serif" font-size="18" letter-spacing="4" fill="#a8968c">NEKO WINTER STUDIO</text>
+
+  <!-- Stamp box -->
+  <rect x="690" y="70" width="130" height="160" rx="6" fill="none" stroke="#d4a395" stroke-width="3" stroke-dasharray="10 7"/>
+  <text x="755" y="145" text-anchor="middle" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#d4a395">STAMP</text>
+  <!-- tiny paw in stamp box -->
+  <g fill="#e8cfc6" transform="translate(755 185)">
+    <ellipse cx="0" cy="6" rx="13" ry="10"/>
+    <circle cx="-14" cy="-8" r="5"/><circle cx="-5" cy="-14" r="5"/>
+    <circle cx="5" cy="-14" r="5"/><circle cx="14" cy="-8" r="5"/>
+  </g>
+
+  <!-- Message area -->
+  <text x="80" y="290" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#8a756b">Message</text>
+  <g stroke="#e8dfd5" stroke-width="2">
+    <line x1="80" y1="360" x2="820" y2="360"/>
+    <line x1="80" y1="430" x2="820" y2="430"/>
+    <line x1="80" y1="500" x2="820" y2="500"/>
+    <line x1="80" y1="570" x2="820" y2="570"/>
+    <line x1="80" y1="640" x2="820" y2="640"/>
+  </g>
+
+  <!-- Divider with a sleeping cat sitting on it -->
+  <line x1="80" y1="740" x2="820" y2="740" stroke="#d4a395" stroke-width="3"/>
+  <g fill="#8a756b" transform="translate(450 740)">
+    <!-- body -->
+    <ellipse cx="0" cy="-34" rx="62" ry="34"/>
+    <!-- head -->
+    <circle cx="-50" cy="-50" r="28"/>
+    <polygon points="-72,-66 -70,-92 -52,-74"/>
+    <polygon points="-44,-76 -30,-96 -26,-66"/>
+    <!-- tail curling around -->
+    <path d="M58,-20 C92,-20 96,-56 74,-62" fill="none" stroke="#8a756b" stroke-width="12" stroke-linecap="round"/>
+  </g>
+  <!-- closed eyes -->
+  <g fill="none" stroke="#fffdf9" stroke-width="3" stroke-linecap="round" transform="translate(450 740)">
+    <path d="M-66,-50 q6,5 12,0"/>
+    <path d="M-46,-50 q6,5 12,0"/>
+  </g>
+  <!-- snowflake dots -->
+  <g fill="#d9e6ee">
+    <circle cx="560" cy="690" r="5"/><circle cx="610" cy="710" r="4"/><circle cx="330" cy="700" r="4"/>
+  </g>
+
+  <!-- Address area -->
+  <text x="80" y="820" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#8a756b">To</text>
+  <g stroke="#e8dfd5" stroke-width="2">
+    <line x1="140" y1="880" x2="820" y2="880"/>
+    <line x1="80" y1="950" x2="820" y2="950"/>
+    <line x1="80" y1="1020" x2="820" y2="1020"/>
+  </g>
+  <text x="80" y="1100" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#8a756b">From</text>
+  <line x1="160" y1="1100" x2="820" y2="1100" stroke="#e8dfd5" stroke-width="2"/>
+</svg>

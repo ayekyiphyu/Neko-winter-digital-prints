@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400" width="600" height="400">
+  <rect width="600" height="400" fill="#dfe9f3"/>
+  <g fill="#ffffff" opacity="0.8">
+    <circle cx="60" cy="50" r="5"/><circle cx="150" cy="110" r="4"/><circle cx="520" cy="70" r="6"/>
+    <circle cx="460" cy="160" r="4"/><circle cx="90" cy="300" r="5"/><circle cx="540" cy="320" r="4"/>
+  </g>
+  <g fill="#b85c48">
+    <ellipse cx="300" cy="250" rx="90" ry="70"/>
+    <circle cx="300" cy="160" r="55"/>
+    <polygon points="255,130 265,80 290,118"/>
+    <polygon points="345,130 335,80 310,118"/>
+  </g>
+  <g fill="#dfe9f3"><circle cx="280" cy="158" r="6"/><circle cx="320" cy="158" r="6"/></g>
+  <text x="300" y="370" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#b85c48">Snowy Nap</text>
+  <text x="300" y="30" text-anchor="middle" font-family="sans-serif" font-size="12" fill="#b85c48" opacity="0.6">PLACEHOLDER — replace with your design</text>
+</svg>

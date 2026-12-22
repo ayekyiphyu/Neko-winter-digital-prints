@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Discourage saving the postcard previews: no long-press "Save Image"
+   menu on iPhone, no dragging the picture to the desktop, no selecting it. */
+img {
+  -webkit-touch-callout: none;
+  -webkit-user-drag: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* Screenshot deterrents for The Collection.
+   A web page cannot stop the OS screenshot key, so instead every preview
+   carries a tiled watermark, and the section blurs when the page loses focus
+   (Windows Snipping Tool, switching apps) or is printed. */
+.wm {
+  position: relative;
+}
+.wm::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='160'%3E%3Ctext x='110' y='80' text-anchor='middle' transform='rotate(-30 110 80)' font-family='sans-serif' font-size='16' font-weight='700' fill='white' fill-opacity='0.55' stroke='black' stroke-opacity='0.12' stroke-width='0.6'%3ENeko Winter Studio · SAMPLE%3C/text%3E%3C/svg%3E");
+  background-repeat: repeat;
+}
+.shielded img {
+  filter: blur(18px);
+}
+@media print {
+  #collection img {
+    visibility: hidden;
+  }
+}
